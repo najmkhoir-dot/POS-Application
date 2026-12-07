@@ -1,0 +1,21 @@
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# Compiled Java Files
+*.class
+
+# Build Directories
+target/
+build/
+out/
+
+# IDE Files
+.idea/
+.vscode/
+
+# Operating System
+.DS_Store
+
